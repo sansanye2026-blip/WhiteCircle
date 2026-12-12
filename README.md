@@ -3,8 +3,8 @@
   <h1>白圈 · WhiteCircle</h1>
   <p><strong>整理服装、角色和动作参考的 AI 工作台</strong></p>
   <p>拖入一组照片，给人脸加白圈，把每套穿搭单独存好。需要动作参考时，还能生成深度图和深度视频。</p>
-  <p><code>2.2.0-beta.8</code>　·　macOS 界面预览　·　由&nbsp;SansanYe&nbsp;制作</p>
-  <p><a href="https://sansanye.cn/software/whitecircle.html">访问官网</a>　 · 　<a href="https://sansanye.cn/software/whitecircle.html#purchase">咨询购买</a>　 · 　<a href="https://github.com/sansanye2026-blip/WhiteCircle/issues">反馈问题</a></p>
+  <p><strong>免费使用</strong>　·　macOS 界面预览　·　由&nbsp;SansanYe&nbsp;制作</p>
+  <p><a href="#开始使用">使用说明</a>　 · 　<a href="https://github.com/sansanye2026-blip/WhiteCircle/issues">反馈问题</a></p>
 </div>
 
 ## 一张拼图，两套穿搭
@@ -34,8 +34,8 @@
 
 ## 开始使用
 
-- **授权**　白圈 2.x 单台电脑买断价为 **¥19.9**。请先在[官网联系 SansanYe](https://sansanye.cn/software/whitecircle.html#purchase)，确认电脑系统、芯片和交付时间。安装包和激活码由作者单独提供。本文展示的是 Mac 预览版，Windows 版本请先确认适配情况。
-- **本地处理**　首次激活和定期核验授权需要联网。智能整理可安装本地视觉模型，深度和视频工具按需下载组件。只有主动配置并允许使用云端视觉接口时，智能整理才会把图片预览发送给所选服务商。
+- **免费使用**　白圈现已改为免费。旧版仍可能显示激活提示，请勿付款。免费版安装包正在验证中。
+- **本地处理**　快速遮脸可离线运行。智能整理可安装本地视觉模型，深度和视频工具按需下载组件。只有主动配置并允许使用云端视觉接口时，智能整理才会把图片预览发送给所选服务商。
 - **示例说明**　主界面取自 2.2.0-beta.8，功能图使用内置人像和 AI 生成的虚构人物素材。服装示例用应用内工具复核了白圈、图片分类和裁切范围。自动检测可能漏检或误检，分享前请检查结果。
 
-此仓库用于产品展示和问题反馈。提交反馈时请注明系统、白圈版本和复现步骤，避免公开包含隐私的照片、路径或激活码。
+此仓库用于产品展示和问题反馈。提交反馈时请注明系统、白圈版本和复现步骤，避免公开包含隐私的照片、文件路径或 API Key。
