@@ -4,8 +4,23 @@
   <p><strong>整理服装、角色和动作参考的 AI 工作台</strong></p>
   <p>拖入一组照片，给人脸加白圈，把每套穿搭单独存好。需要动作参考时，还能生成深度图和深度视频。</p>
   <p><strong>免费使用</strong>　·　2.2.0-beta.9　·　macOS / Windows　·　由&nbsp;SansanYe&nbsp;制作</p>
-  <p><a href="#开始使用">使用说明</a>　 · 　<a href="https://github.com/sansanye2026-blip/WhiteCircle/issues">反馈问题</a></p>
+  <p><a href="https://github.com/sansanye2026-blip/WhiteCircle/releases/tag/v2.2.0-beta.9"><strong>免费下载</strong></a>　 · 　<a href="#开始使用">使用说明</a>　 · 　<a href="https://github.com/sansanye2026-blip/WhiteCircle/issues">反馈问题</a></p>
 </div>
+
+## 免费下载
+
+选择与你的电脑匹配的版本。安装包仅在 GitHub 发布，无需付费、注册或激活。
+
+| 电脑 | 下载安装包 |
+| --- | --- |
+| Mac · Apple 芯片（M 系列） | [下载 ARM64 版](https://github.com/sansanye2026-blip/WhiteCircle/releases/download/v2.2.0-beta.9/WhiteCircle-2.2.0-beta.9-mac-arm64.dmg) |
+| Mac · Intel 芯片 | [下载 x64 版](https://github.com/sansanye2026-blip/WhiteCircle/releases/download/v2.2.0-beta.9/WhiteCircle-2.2.0-beta.9-mac-x64.dmg) |
+| Windows · Intel / AMD | [下载 x64 版](https://github.com/sansanye2026-blip/WhiteCircle/releases/download/v2.2.0-beta.9/WhiteCircle-2.2.0-beta.9-win-x64.exe) |
+| Windows · ARM 芯片 | [下载 ARM64 版](https://github.com/sansanye2026-blip/WhiteCircle/releases/download/v2.2.0-beta.9/WhiteCircle-2.2.0-beta.9-win-arm64.exe) |
+
+[版本说明](https://github.com/sansanye2026-blip/WhiteCircle/releases/tag/v2.2.0-beta.9)　·　[SHA-256 校验文件](https://github.com/sansanye2026-blip/WhiteCircle/releases/download/v2.2.0-beta.9/SHA256SUMS.txt)
+
+本次为免费预览版。Apple 芯片 Mac 已实测，Intel 版通过 Rosetta 验证，Windows 两版均已解包校验，尚未在 Windows 电脑上实测。Mac 版使用临时签名，未经 Apple 公证，Windows 版未签名，首次打开时系统可能拦截。
 
 ## 一张拼图，两套穿搭
 
